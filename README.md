@@ -15,3 +15,9 @@ For the hardware, due to time constraints only the shift register segment was bu
 ## Limitations
 Patterns are lost at power-off. Fixed 4-digit length.
 
+## For juniors
+- Build it stage by stage and test each part before moving on.
+- Debugging takes longer than building, so start early.
+- Use this as a reference, not a copy. Your teacher will want to see that you understand it.
+
+Best of luck, kiddos! ૮₍˶ᵔ ᵕ ᵔ˶₎ა
