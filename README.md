@@ -16,7 +16,7 @@ For the hardware, due to time constraints only the shift register segment was bu
 Patterns are lost at power-off. Fixed 4-digit length.
 
 ## Final Project Look
-![The image goes here]()
+![The image goes here](https://github.com/Pam236/Pattern-Based-Digital-Lock-System/blob/main/Final%20Design/final%20project%20image.png?raw=true)
 
 ## For juniors
 - Build it stage by stage and test each part before moving on.
