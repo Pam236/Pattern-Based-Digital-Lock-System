@@ -8,8 +8,8 @@ Pattern based digital lock system in Logisim and Shift Register Application in H
 For the hardware, due to time constraints only the shift register segment was built where the keypad, octal D registers was used for input and 4 bit shifting connected with he 4 common anode 7-segment displays.
 
 ## Files
-- logisim/: circuit files
-- hardware/: 74HC147, 74HC04, 74LS30, 74LS10, 74HCT14, 74LS273, 74HC47, 0.1 uF capacitors, 10K ohm pull up resistors, 330 ohm resistors, 3V leds for testing, common anode 7 segment displays, jumper wires, 7805 5V regulator, push buttons
+- logisim: circuit files
+- hardware: 74HC147, 74HC04, 74LS30, 74LS10, 74HCT14, 74LS273, 74HC47, 0.1 uF capacitors, 10K ohm pull up resistors, 330 ohm resistors, 3V leds for testing, common anode 7 segment displays, jumper wires, 7805 5V regulator, push buttons
 
 
 ## Limitations
