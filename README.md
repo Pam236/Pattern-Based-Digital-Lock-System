@@ -1,5 +1,5 @@
 # Pattern-Based-Digital-Lock-System
-CSE231 pattern-based digital lock system in Logisim and Shift Register Application in Hardware. Hardware will foreseeably be more updated. This project was done for the CSE231 Digital Logic Design Course. A keypad lock that stores up to 3 four-digit patterns.
+Pattern based digital lock system in Logisim and Shift Register Application in Hardware. Hardware will foreseeably be more updated. This project was done for the Digital Logic Design Course. A keypad lock that stores up to 3 four-digit patterns.
 
 ## Features
 -User mode: In the user mode, the user is allowed to save at max 3 patterns. The user is also able to check and input against all three of them.
@@ -21,6 +21,6 @@ Patterns are lost at power-off. Fixed 4-digit length.
 ## For juniors
 - Build it stage by stage and test each part before moving on.
 - Debugging takes longer than building, so start early.
-- Use this as a reference, not a copy. Your teacher will want to see that you understand it.
+- Understanding the reference for improvisation rather than replicating will always be more cool.
 
 Best of luck, kiddos! ૮₍˶ᵔ ᵕ ᵔ˶₎ა
