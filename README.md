@@ -2,8 +2,8 @@
 Pattern based digital lock system in Logisim and Shift Register Application in Hardware. Hardware will foreseeably be more updated. This project was done for the Digital Logic Design Course. A keypad lock that stores up to 3 four-digit patterns.
 
 ## Features
--User mode: In the user mode, the user is allowed to save at max 3 patterns. The user is also able to check and input against all three of them.
--Admin Mode: In admin mode, the admin can view all the patterns, delete and edit any pattern.
+- User mode: In the user mode, the user is allowed to save at max 3 patterns. The user is also able to check and input against all three of them.
+- Admin Mode: In admin mode, the admin can view all the patterns, delete and edit any pattern.
 
 For the hardware, due to time constraints only the shift register segment was built where the keypad, octal D registers was used for input and 4 bit shifting connected with he 4 common anode 7-segment displays.
 
